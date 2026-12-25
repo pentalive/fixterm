@@ -1,0 +1,11 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=fixterm
+GenericName=Terminal
+Comment=Terminal with a constant 80x25 grid
+Exec=/usr/local/bin/fixterm
+Icon=fixterm
+Terminal=false
+Categories=System;TerminalEmulator;
+StartupWMClass=fixterm
