@@ -63,5 +63,3 @@ Saved in `~/.config/fixterm/config` (or under `$XDG_CONFIG_HOME` if set).
 
 GPLv3 or later  see the LICENSE file.
 
-
-# fixterm
