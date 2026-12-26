@@ -7,8 +7,15 @@ LDLIBS   = $(shell pkg-config --libs $(PKGS)) -lutil -lm
 fixterm: fixterm.c
 	$(CC) $(CFLAGS) -o $@ $< $(LDLIBS)
 
+
+PREFIX  ?= /usr/local
+
 install: fixterm
-	install -Dm755 fixterm $(DESTDIR)/usr/local/bin/fixterm
+	install -Dm755 fixterm $(DESTDIR)$(PREFIX)/bin/fixterm
+	install -Dm644 fixterm.svg $(DESTDIR)$(PREFIX)/share/icons/hicolor/scalable/apps/fixterm.svg
+	mkdir -p $(DESTDIR)$(PREFIX)/share/applications
+	sed 's|@BIN@|$(PREFIX)/bin/fixterm|' fixterm.desktop.in > $(DESTDIR)$(PREFIX)/share/applications/fixterm.desktop
+
 
 clean:
 	rm -f fixterm
