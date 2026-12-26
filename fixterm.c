@@ -2,9 +2,12 @@
  * fixterm - a terminal emulator with a constant-size character grid
  * (80x25 by default; --size=COLSxROWS to change).
  *
- * The PTY is created at the grid size and never resized. When the window changes
- * size, glyphs are re-rasterized at a new size so the grid always fills
- * (or fits inside) the window.
+ * Copyright (C) 2026 Your Name
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ *
+ * The PTY is created at the grid size and never resized. When the
+ * window changes size, glyphs are re-rasterized at a new size so the
+ * grid always fills (or fits inside) the window.
  *
  * Stack: SDL2 (window/input/render), FreeType (glyphs),
  *        fontconfig (font lookup), libvterm (escape sequence emulation).
